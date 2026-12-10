@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.env
+.env.*
+lexmount.env
+.lexmount.env
+.runtime.config.lock
+.runtime.config.tmp-*
